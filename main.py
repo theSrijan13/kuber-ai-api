@@ -562,7 +562,7 @@ if __name__ == "__main__":
     
     uvicorn.run(
         app,
-        host="127.0.0.1",
+        host="0.0.0.0",  # Changed from 127.0.0.1 to 0.0.0.0 for Render
         port=port,
         log_level="info"
     )
